@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: a7da43441dc684a42ad2041608d52370
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - planningDocumentPrefab: {instanceID: 0}
+  - softItemPrefab: {instanceID: 0}
+  - graphicItemPrefab: {instanceID: 0}
+  - adviceItemPrefab: {instanceID: 0}
+  - blessingItemPrefab: {instanceID: 0}
+  - planningMotionPrefab: {instanceID: 0}
+  - softMotionPrefab: {instanceID: 0}
+  - graphicMotionPrefab: {instanceID: 0}
+  - adviceMotionPrefab: {instanceID: 0}
+  - blessingMotionPrefab: {instanceID: 0}
+  - developmentResultPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
